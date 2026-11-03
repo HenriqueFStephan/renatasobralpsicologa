@@ -20,7 +20,7 @@ import { Title } from "@angular/platform-browser";
       </p>
       <p>
         Conheci o sofrimento mental gerado por mudanças da organização do trabalho após privatização em banco na
-        especialização. De 2008 a 2010, no mestrado na Universidade Estadual de Londrina (UEL), propus uma reflexão sobre
+        especialização. De 2008 a 2010, no mestrado na UNESP de Assis, propus uma reflexão sobre
         a compreensão do que era saúde do trabalhador para os gestores de saúde pública municipal e estadual do oeste
         paulista, uma vez que eles eram responsáveis por ações de referência. E entre 2011 e 2015, na UNICAMP,
         debrucei-me sobre minha tese de Doutorado: estresse no trabalho e a adaptação e aplicação de uma ferramenta de
