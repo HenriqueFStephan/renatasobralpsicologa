@@ -8,6 +8,7 @@ interface NavItem {
   label: string;
   path: string;
   home?: boolean;
+  mark?: boolean;
 }
 
 @Component({
@@ -29,9 +30,10 @@ interface NavItem {
             *ngFor="let item of nav"
             [routerLink]="item.path"
             [class.home-link]="item.home"
+            [class.with-mark]="item.mark"
             [class.active]="isActive(item)"
             (click)="menuOpen = false"
-            >{{ item.label }}</a
+            ><img *ngIf="item.mark" class="nav-mark" src="assets/stephan-mark.png" alt="" />{{ item.label }}</a
           >
         </nav>
         <div class="social">
@@ -69,6 +71,7 @@ export class ShellComponent {
     { label: "HOME", path: "/", home: true },
     { label: "RENATA SOBRAL", path: "/renata-sobral" },
     { label: "CAMINHO ACADÊMICO", path: "/caminho-academico" },
+    { label: "PARA EMPRESAS", path: "/para-empresas", mark: true },
     { label: "PSICOTERAPIA", path: "/psicoterapia" },
     { label: "O NOVO CONSULTÓRIO", path: "/o-consultorio" },
     { label: "AGENDE SUA CONSULTA", path: "/agende-sua-consulta" },

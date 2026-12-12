@@ -36,6 +36,10 @@ export const routes: Routes = [
         loadComponent: () => import("./pages/caminho/caminho.component").then((m) => m.CaminhoComponent),
       },
       {
+        path: "para-empresas",
+        loadComponent: () => import("./pages/empresas/empresas.component").then((m) => m.EmpresasComponent),
+      },
+      {
         path: "psicoterapia",
         loadComponent: () => import("./pages/psicoterapia/psicoterapia.component").then((m) => m.PsicoterapiaComponent),
       },
